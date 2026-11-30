@@ -1,3 +1,9 @@
+## [0.1.48](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.47...talktrack%400.1.48) (2026-11-30)
+
+### Build System
+
+* **deps-dev:** bump @exadev/eslint-config from 3.1.0 to 3.1.2 ([2692a25](https://github.com/ExaDev/talktrack/commit/2692a258e81bc344952d09bf1ff9ee28eea40310))
+
 ## [0.1.47](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.46...talktrack%400.1.47) (2026-11-30)
 
 ### Build System
