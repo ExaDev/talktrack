@@ -1,3 +1,9 @@
+## [0.1.46](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.45...talktrack%400.1.46) (2026-11-30)
+
+### Continuous Integration
+
+* gate Dependabot auto-merge on the pull request author ([d9aeac2](https://github.com/ExaDev/talktrack/commit/d9aeac212a87b324be09211d8fb086bc5514a2aa))
+
 ## [0.1.45](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.44...talktrack%400.1.45) (2026-11-26)
 
 ### Build System
