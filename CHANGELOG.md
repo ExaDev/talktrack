@@ -1,3 +1,9 @@
+## [0.1.47](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.46...talktrack%400.1.47) (2026-11-30)
+
+### Build System
+
+* **deps-dev:** bump lint-staged from 17.6.1 to 17.6.2 ([bb74cff](https://github.com/ExaDev/talktrack/commit/bb74cffd8f3352c92d23f370d87930e9abf85456))
+
 ## [0.1.46](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.45...talktrack%400.1.46) (2026-11-30)
 
 ### Continuous Integration
