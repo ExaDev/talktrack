@@ -1,3 +1,10 @@
+## [0.1.49](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.48...talktrack%400.1.49) (2026-12-02)
+
+### Build System
+
+* **deps-dev:** bump @types/node from 26.6.6 to 26.6.10 ([646389d](https://github.com/ExaDev/talktrack/commit/646389db896801f0e6b28b6035b127e611d8b5a3))
+* **deps-dev:** bump vitest from 5.1.1 to 5.1.2 ([a86b18d](https://github.com/ExaDev/talktrack/commit/a86b18db770d140ec58727c0bf378fea66f6cc28))
+
 ## [0.1.48](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.47...talktrack%400.1.48) (2026-11-30)
 
 ### Build System
