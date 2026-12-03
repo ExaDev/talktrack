@@ -1,3 +1,9 @@
+## [0.1.50](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.49...talktrack%400.1.50) (2026-12-03)
+
+### Build System
+
+* **deps-dev:** bump @types/node from 26.6.10 to 26.6.11 ([2f128a2](https://github.com/ExaDev/talktrack/commit/2f128a2d7178a1940c69e13ac4a387f87b674950))
+
 ## [0.1.49](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.48...talktrack%400.1.49) (2026-12-02)
 
 ### Build System
