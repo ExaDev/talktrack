@@ -1,3 +1,9 @@
+## [0.1.54](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.53...talktrack%400.1.54) (2026-12-09)
+
+### Build System
+
+* **deps-dev:** bump @commitlint/config-conventional ([b56b1b4](https://github.com/ExaDev/talktrack/commit/b56b1b425e05115517de4023f8f822bbaf08527b))
+
 ## [0.1.53](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.52...talktrack%400.1.53) (2026-12-09)
 
 ### Build System
