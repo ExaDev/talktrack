@@ -1,3 +1,10 @@
+## [0.1.53](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.52...talktrack%400.1.53) (2026-12-09)
+
+### Build System
+
+* **deps-dev:** bump @commitlint/cli from 21.2.4 to 21.3.0 ([2e31265](https://github.com/ExaDev/talktrack/commit/2e3126518cf9cf22d3506b3cad3841d38f5951c0))
+* **deps-dev:** bump globals from 17.14.0 to 17.15.0 ([abb8dd3](https://github.com/ExaDev/talktrack/commit/abb8dd37cd58610ebf2a2324de23c6ddba56c645))
+
 ## [0.1.52](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.51...talktrack%400.1.52) (2026-12-07)
 
 ### Build System
