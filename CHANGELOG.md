@@ -1,3 +1,9 @@
+## [0.1.56](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.55...talktrack%400.1.56) (2026-12-10)
+
+### Build System
+
+* **deps-dev:** bump @playwright/test from 1.65.1 to 1.65.2 ([c7d0531](https://github.com/ExaDev/talktrack/commit/c7d0531d42d3d3df68259fb2bc8c4f45a9f4bcd9))
+
 ## [0.1.55](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.54...talktrack%400.1.55) (2026-12-10)
 
 ### Build System
