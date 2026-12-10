@@ -1,3 +1,9 @@
+## [0.1.55](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.54...talktrack%400.1.55) (2026-12-10)
+
+### Build System
+
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 ([4dbd235](https://github.com/ExaDev/talktrack/commit/4dbd235d328873f5e6fbf321c91cbb1c74da8b2d))
+
 ## [0.1.54](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.53...talktrack%400.1.54) (2026-12-09)
 
 ### Build System
