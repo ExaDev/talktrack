@@ -1,3 +1,9 @@
+## [0.1.58](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.57...talktrack%400.1.58) (2026-12-11)
+
+### Build System
+
+* **deps-dev:** bump prettier from 3.10.1 to 3.10.2 ([339d326](https://github.com/ExaDev/talktrack/commit/339d326115e684891c4c6282151e341fec2f4ff7))
+
 ## [0.1.57](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.56...talktrack%400.1.57) (2026-12-11)
 
 ### Build System
