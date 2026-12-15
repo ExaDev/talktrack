@@ -1,3 +1,9 @@
+## [0.1.62](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.61...talktrack%400.1.62) (2026-12-15)
+
+### Build System
+
+* **deps-dev:** bump eslint-config-prettier from 10.1.9 to 10.2.0 ([53d32bb](https://github.com/ExaDev/talktrack/commit/53d32bba72fad0d0f002cbc4cd77134a2caf7b69))
+
 ## [0.1.61](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.60...talktrack%400.1.61) (2026-12-15)
 
 ### Build System
