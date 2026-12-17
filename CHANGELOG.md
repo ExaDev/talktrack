@@ -1,3 +1,9 @@
+## [0.1.64](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.63...talktrack%400.1.64) (2026-12-17)
+
+### Build System
+
+* **deps-dev:** bump tsdown from 0.23.9 to 0.23.10 ([b93097c](https://github.com/ExaDev/talktrack/commit/b93097c98b45b71b7f2340666980f4aef8215c07))
+
 ## [0.1.63](https://github.com/ExaDev/talktrack/compare/talktrack%400.1.62...talktrack%400.1.63) (2026-12-17)
 
 ### Build System
